@@ -1,0 +1,7 @@
+Remove-Item -Recurse -Force build
+
+cmake -S . -B build -G "MinGW Makefiles" -DCMAKE_PREFIX_PATH="C:/Qt/6.9.0/mingw_64/lib/cmake"  (makes build folder)
+
+cmake --build build (makes exe)
+
+./build/StockTracker.exe
